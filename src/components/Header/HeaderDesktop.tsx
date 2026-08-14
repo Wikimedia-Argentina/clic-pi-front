@@ -11,61 +11,17 @@ function HeaderDesktop() {
         rel="home"
       >
         <Image
-          src="https://clic.wikimedia.org.ar/wp-content/themes/clic/build/img/clic-logo.svg"
-          alt="Clic - Cultura Libre Conectada"
+          src="/wikimedia_arg.svg"
+          alt="Wikimedia Argentina"
           height={0}
           width={250}
         />
       </a>
 
-      <div className=" h-full lg:pl-10 text-[13px]  ">
-        <ul className="flex text-gray-800 h-full   ">
-          <li className="lg:ml-4  border-collapse border border-gray-200 xl:pt-4   py-2 px-4 min-w-[170px] ">
-            <a href="" className="flex items-center gap-2 ">
-              <Image
-                src="/divulgacion-y-acceso.png"
-                alt="IMG"
-                height={60}
-                width={60}
-              />
-              <div className=" ">
-                {" "}
-                <em className="  font-bold text-black">Sobre nosotros</em>
-              </div>{" "}
-            </a>
-          </li>
-          <li className=" border-collapse border border-gray-200 py-2 px-5 xl:pt-4 min-w-[180px]">
-            <a href="" className="flex items-center gap-2 ">
-              <Image
-                src="/divulgacion-y-acceso.png"
-                alt="IMG"
-                height={60}
-                width={60}
-              />
-              <div className="">
-                {" "}
-                <em className="  font-bold  text-black">Acceso a la cultura</em>
-              </div>{" "}
-            </a>
-          </li>
-          <li className=" border-collapse border border-gray-200 py-2 px-5 xl:pt-4 min-w-[200px]">
-            <a
-              href="https://commons.wikimedia.org/wiki/Main_Page"
-              className="flex items-center gap-2 "
-            >
-              <Image
-                src="/divulgacion-y-acceso.png"
-                alt="IMG"
-                height={50}
-                width={60}
-              />
-              <div className=" ">
-                {" "}
-                <em className="  font-bold  text-black">Proyectos Wikimedia</em>
-              </div>{" "}
-            </a>
-          </li>
-        </ul>
+      <div className="h-full flex items-center lg:pl-10">
+        <b className="text-2xl md:text-3xl lg:text-4xl font-bold text-black">
+          Calculadora de propiedad intelectual
+        </b>
       </div>
     </nav>
   );
