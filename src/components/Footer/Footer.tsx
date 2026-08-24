@@ -10,7 +10,7 @@ function Footer() {
           height={200}
           width={200}/> */}
         <p className=" mt-5 text-sm">Esta obra está bajo una Licencia Creative Commons Atribución 4.0 Internacional.</p>
-       
+        <p className=" mt-5 text-sm">Versión 1.1 actualizado por Franco Martinetti</p>
       </footer>
     </div>
   );
